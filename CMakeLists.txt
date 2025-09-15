@@ -160,6 +160,7 @@ find_package(Threads REQUIRED)
 
 set(_protobuf_FIND_ZLIB)
 if (protobuf_WITH_ZLIB)
+  hunter_add_package(ZLIB)
   find_package(ZLIB)
   if (ZLIB_FOUND)
     set(HAVE_ZLIB 1)
